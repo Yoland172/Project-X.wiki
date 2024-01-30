@@ -12,3 +12,4 @@
 <img width="302" alt="image" src="https://github.com/Yoland172/Project-X/assets/39631608/e87f6d12-eab3-4150-900e-2d1488b88879">
 7) since all these files are react components, move this folder to src -> components:
 <img width="238" alt="image" src="https://github.com/Yoland172/Project-X/assets/39631608/0e7586b8-79f1-4774-ac30-14b0ecb3e156">
+8) add a case where no movies were found
