@@ -6,3 +6,5 @@ https://uk.legacy.reactjs.org/docs/error-boundaries.html
 https://www.youtube.com/watch?v=gyqAW0--0Tc
 
 In few words, you can wrap your components with potential errors into ErrorBoundary component and in places like above you can throw error instead of logging it. ErrorBoundary mechanism will handle this errors for you by itself.
+
+Note! Do this changes in separate PR
